@@ -1,0 +1,25 @@
+{
+  "profile": {
+    "name": "Alex Carter",
+    "role": "Full-Stack Web Developer",
+    "bio": "I build clean, user-friendly web experiences with a focus on speed, accessibility, and thoughtful design.",
+    "email": "alex@example.com"
+  },
+  "projects": [
+    {
+      "id": 1,
+      "title": "Project One",
+      "description": "Landing page redesign that improved conversions and gave the brand a stronger visual identity."
+    },
+    {
+      "id": 2,
+      "title": "Project Two",
+      "description": "Dashboard UI for tracking product metrics in real-time with clear data storytelling."
+    },
+    {
+      "id": 3,
+      "title": "Project Three",
+      "description": "Content site optimized for SEO and performance, delivering faster page loads on mobile."
+    }
+  ]
+}

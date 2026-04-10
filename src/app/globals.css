@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f4f2ec;
+  --foreground: #1c1f1a;
+  --surface: #fffdfa;
+  --border: #d8d2c5;
+  --accent: #2f6f54;
 }
 
 @theme inline {
@@ -14,13 +17,121 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #1a1f1d;
+    --foreground: #ece8df;
+    --surface: #242b28;
+    --border: #38413d;
+    --accent: #75c59f;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+.portfolio-page {
+  width: min(960px, 92%);
+  margin: 0 auto;
+  padding: 4rem 0 5rem;
+  display: grid;
+  gap: 3rem;
+}
+
+.hero {
+  display: grid;
+  gap: 1rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: clamp(2.1rem, 5vw, 3.2rem);
+  line-height: 1.08;
+  font-weight: 700;
+}
+
+.hero p {
+  max-width: 62ch;
+  color: color-mix(in oklab, var(--foreground) 80%, white 20%);
+}
+
+.rendered-at {
+  font-size: 0.9rem;
+  color: color-mix(in oklab, var(--foreground) 65%, white 35%);
+}
+
+.profile-role {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.cta-link {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.7rem 1.15rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.cta-link:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.1rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.contact {
+  border-top: 1px solid var(--border);
+  padding-top: 1.5rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+@media (max-width: 840px) {
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .portfolio-page {
+    padding-top: 3rem;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
 }
