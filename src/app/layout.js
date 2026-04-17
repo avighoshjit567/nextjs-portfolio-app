@@ -12,8 +12,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Alex Carter | Portfolio",
-  description: "Simple one-page portfolio website built with Next.js",
+  title: "Avijit Ghosh | Full Stack Developer",
+  description:
+    "Portfolio website for Avijit Ghosh, a full stack developer focused on Laravel, Vue, Next.js, and product-driven web apps.",
 };
 
 export default function RootLayout({ children }) {
@@ -22,7 +23,7 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full">{children}</body>
     </html>
   );
 }
